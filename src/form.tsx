@@ -1,5 +1,5 @@
-//creeateMint function is a helper
-import {getMinimumBalanceForRentExemptMint, MINT_SIZE, createInitializeMint2Instruction, getMintLen, ExtensionType, TYPE_SIZE, LENGTH_SIZE, createInitializeMetadataPointerInstruction, createInitializeMintInstruction, createInitializeInstruction, TOKEN_2022_PROGRAM_ID, getAssociatedTokenAddressSync, createAssociatedTokenAccountInstruction, createMintToInstruction } from '@solana/spl-token';
+
+import {getMintLen, ExtensionType, TYPE_SIZE, LENGTH_SIZE, createInitializeMetadataPointerInstruction, createInitializeMintInstruction, createInitializeInstruction, TOKEN_2022_PROGRAM_ID } from '@solana/spl-token';
 import { useConnection, useWallet } from '@solana/wallet-adapter-react';
 import { Keypair, SystemProgram, Transaction } from '@solana/web3.js';
 import React, { useState } from 'react';
